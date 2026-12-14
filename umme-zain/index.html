@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#14532d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Umme Zain">
+<link rel="manifest" href="/umme-zain/manifest.json">
+<link rel="apple-touch-icon" href="/umme-zain/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/umme-zain/icon-192.png">
 <title>Umme Zain — Quran Lead Hunter</title>
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f4f7f4;color:#17301f;line-height:1.5}
@@ -97,5 +105,16 @@ footer{text-align:center;color:#6b7f6f;font-size:13px;padding:24px 0}
 <textarea id="reply" readonly>Assalamualaikum, I am Hafiza Umme Zain, an online Quran teacher for kids and sisters. I teach Noorani Qaida with Tajweed, Nazra Quran and Hifz-ul-Quran in a 30 minute daily class on Zoom/WhatsApp, with timings suitable for UK, USA, Canada and Australia. Your first trial class is free, with no obligation. Please message me on WhatsApp +92 304 5765305 to book the free trial. Jazakumullah khairan.</textarea>
 <p><button class="btn" onclick="navigator.clipboard.writeText(document.getElementById('reply').value);this.textContent='Copy ho gaya ✓'">Reply Copy Karein</button></p>
 
+<h2>Mobile par App ki tarah lagayein</h2>
+<div class="card">
+<p><strong>Android (Chrome):</strong> upar right side par teen dots (⋮) dabayein → <strong>Add to Home screen</strong> ya <strong>Install app</strong> select karein → Add/Install dabayein. Home screen par "Umme Zain" ka icon ban jayega.</p>
+<p><strong>iPhone (Safari):</strong> neeche Share wala button dabayein → <strong>Add to Home Screen</strong> select karein → Add dabayein. Home screen par "Umme Zain" ka icon ban jayega.</p>
+<p class="small">Phir roz sirf icon dabana hai, link dobara likhne ki zaroorat nahi.</p>
+</div>
+
 <footer>Umme Zain — Quran Lead Hunter · Snapshot 15 Dec 2026 · Leads rozana update hoti hain</footer>
-</div></body></html>
+</div>
+<script>
+if('serviceWorker' in navigator){navigator.serviceWorker.register('/umme-zain/sw.js').catch(function(){});}
+</script>
+</body></html>
