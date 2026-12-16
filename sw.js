@@ -3,7 +3,7 @@
    offline navigation fallback to the homepage. */
 "use strict";
 
-var CACHE_NAME = "herb-organics-v52";
+var CACHE_NAME = "herb-organics-v53";
 
 var CORE_ASSETS = [
   "/",
