@@ -10,6 +10,16 @@
 - [Shampoo + Soap Bundle](https://herborganic.store/products/nabat-bundle): Rs. 1,299
 - [About](https://herborganic.store/about): About the family brand
 - [Blog](https://herborganic.store/blog/): Hair and skin care guides
+- [Search](https://herborganic.store/search): Search products and guides
+- [Hair Care Guides](https://herborganic.store/blog/category/hair-care): Shampoo and hair oil guides
+- [Skin Care Guides](https://herborganic.store/blog/category/skin-care): Herbal soap and skin guides
+- [Best Shampoo in Pakistan](https://herborganic.store/blog/best-shampoo-in-pakistan-how-to-choose): How to choose a herbal hair shampoo
+- [Best Soap in Pakistan](https://herborganic.store/blog/best-soap-in-pakistan-herbal-soap-guide): How to choose a natural herbal soap
+- [Contact](https://herborganic.store/contact): WhatsApp and email contact
+- [Shipping Policy](https://herborganic.store/shipping): Delivery Rs. 200 in 3-5 days, Cash on Delivery
+- [Returns & Refund](https://herborganic.store/returns): 7-day returns, damaged product replaced, refund after inspection
+- [Privacy Policy](https://herborganic.store/privacy)
+- [Terms of Service](https://herborganic.store/terms)
 
 ## Contact
 - Email: info@herborganic.store
