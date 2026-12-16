@@ -863,8 +863,12 @@ blockquote.instagram-media { min-width: 0 !important; max-width: 100% !important
    fixed right:18px par rehta hai.
    ============================================================ */
 html.store-scaling body { visibility: hidden; }
-#store-scaler { width: 1200px; transform-origin: top left; }
-body.store-scaled { overflow-x: hidden; }
+/* v53: wrapper flow se bahar (absolute) — transform layout height
+   nahi badalta, is liye flow me rehne se neechay unscaled height
+   jitni safed khali space ban jati thi. Body height JS scaled
+   content ke barabar rakhta hai. */
+#store-scaler { position: absolute; top: 0; left: 0; width: 1200px; transform-origin: top left; }
+body.store-scaled { position: relative; overflow-x: hidden; }
 body.store-scaled .hero-grid { grid-template-columns: 1.15fr .85fr; }
 body.store-scaled .grid-3 { grid-template-columns: repeat(3, 1fr); }
 body.store-scaled .grid-2 { grid-template-columns: repeat(2, 1fr); }
