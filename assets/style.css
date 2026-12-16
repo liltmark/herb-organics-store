@@ -847,3 +847,54 @@ html, body { overflow-x: hidden; overflow-x: clip; max-width: 100%; }
 .ot-bar, .trust-strip, .site-header, .hero, .section, .site-footer { max-width: 100%; overflow-x: clip; }
 img, iframe, video, table { max-width: 100%; }
 blockquote.instagram-media { min-width: 0 !important; max-width: 100% !important; }
+
+/* ============================================================
+   v52 — right khali space ka asal fix (2026-12-16, mudasir)
+   v51 scaler (JS se initial-scale badalna) Chromium me chala
+   lekin mudasir ke phone (Samsung Internet) par browser ne
+   JS-badla initial-scale ignore kar diya, space reh gayi.
+   Ab deterministic tareeqa: viewport device-width hai, aur
+   script.js asal 1200px layout ko #store-scaler wrapper me
+   transform: scale(screen/1200) se poori screen par fit
+   karta hai. Neeche walay rules sirf scaled halat me desktop
+   grid zabardasti lagatay hain (media queries 390px viewport
+   dekh kar stacking kar deti theen). Layout/structure/rang/
+   prices waisay hi; WhatsApp/agent button wrapper se bahar
+   fixed right:18px par rehta hai.
+   ============================================================ */
+html.store-scaling body { visibility: hidden; }
+#store-scaler { width: 1200px; transform-origin: top left; }
+body.store-scaled { overflow-x: hidden; }
+body.store-scaled .hero-grid { grid-template-columns: 1.15fr .85fr; }
+body.store-scaled .grid-3 { grid-template-columns: repeat(3, 1fr); }
+body.store-scaled .grid-2 { grid-template-columns: repeat(2, 1fr); }
+body.store-scaled .product-hero { grid-template-columns: 1fr 1.1fr; }
+body.store-scaled .two-col { grid-template-columns: 1fr 1fr; }
+body.store-scaled .order-form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+body.store-scaled .footer-grid { grid-template-columns: 1.4fr 1fr 1fr; }
+body.store-scaled .video-grid { grid-template-columns: repeat(3, 1fr); }
+body.store-scaled .review-links { grid-template-columns: 1fr 1fr; }
+body.store-scaled .concern-grid { grid-template-columns: repeat(4, 1fr); }
+body.store-scaled .nav-toggle { display: none; }
+body.store-scaled .main-nav { display: flex; position: static; flex-direction: row; align-items: center; padding: 0; border-bottom: none; background: none; }
+body.store-scaled .main-nav a { padding: 0; }
+body.store-scaled .section { padding: 64px 0; }
+body.store-scaled .hero { padding: 64px 0 70px; }
+body.store-scaled .order-box { padding: 22px 18px; }
+body.store-scaled .card-body { padding: 20px 22px 24px; }
+body.store-scaled #products .grid-3 { gap: 26px; }
+body.store-scaled #products .card-body { padding: 20px 22px 24px; gap: 7px; }
+body.store-scaled #products .card-body h3 { font-size: 1.22rem; line-height: normal; }
+body.store-scaled #products .card-body p { display: block; }
+body.store-scaled #products .card-body .p-for { display: inline-block; font-size: inherit; padding: inherit; }
+body.store-scaled #products .chip-row { display: flex; }
+body.store-scaled #products .price { font-size: inherit; }
+body.store-scaled #products .price small { display: inline; font-size: inherit; }
+body.store-scaled #products .btn { padding: 13px 28px; font-size: 1rem; border-radius: 999px; }
+body.store-scaled #products .btn-outline { font-size: .94rem; }
+body.store-scaled .wa-float { right: 18px; }
+body.store-scaled .chat-fab { right: 18px; bottom: 88px; }
+body.store-scaled .chat-panel { right: 18px; }
+body.store-scaled .wa-float { transform: scale(.6); transform-origin: bottom right; bottom: 14px; }
+body.store-scaled .chat-fab { transform: scale(.6); transform-origin: bottom right; bottom: 56px; }
+body.store-scaled .p-fab { transform: scale(.6); transform-origin: bottom left; }
