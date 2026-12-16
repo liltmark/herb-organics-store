@@ -346,3 +346,34 @@
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") { closeD(); } });
   } catch (e) {}
 })();
+
+/* v52 store scaler: asal 1200px layout ko mobile screen par
+   transform scale se poora fit karo (khali space khatam,
+   structure waisa hi). Sirf un pages par jahan
+   <meta name="store-scale" content="1200"> hai. */
+(function () {
+  "use strict";
+  var meta = document.querySelector('meta[name="store-scale"]');
+  if (!meta || window.innerWidth >= 900) {
+    document.documentElement.classList.remove("store-scaling");
+    return;
+  }
+  var W = parseInt(meta.getAttribute("content"), 10) || 1200;
+  var wrap = document.createElement("div");
+  wrap.id = "store-scaler";
+  var fixed = document.body.querySelectorAll(".wa-float, .p-fab, .p-drawer, .p-backdrop");
+  while (document.body.firstChild) { wrap.appendChild(document.body.firstChild); }
+  document.body.appendChild(wrap);
+  fixed.forEach(function (el) { document.body.appendChild(el); });
+  document.body.classList.add("store-scaled");
+  function fit() {
+    var s = window.innerWidth / W;
+    wrap.style.transform = "scale(" + s + ")";
+    document.body.style.height = Math.ceil(wrap.scrollHeight * s) + "px";
+  }
+  fit();
+  window.addEventListener("resize", fit);
+  window.addEventListener("orientationchange", function () { setTimeout(fit, 300); });
+  window.addEventListener("load", fit);
+  document.documentElement.classList.remove("store-scaling");
+})();
