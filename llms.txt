@@ -1,0 +1,16 @@
+# Herb & Organics
+
+> Family-run Pakistani brand selling herbal hair and skin care products, with cash on delivery across Pakistan.
+
+## Main pages
+- [Home](https://herborganic.store/): Store home and product overview
+- [NABAT Herbal Shampoo](https://herborganic.store/products/nabat-shampoo): 300ml, Rs. 999
+- [Nabat Herbal Soap](https://herborganic.store/products/beldi-black-soap): Small Rs. 300, Large Rs. 500
+- [Nabat Hair Oil](https://herborganic.store/products/nabat-oil): Small Rs. 700, Big Rs. 1,000
+- [Shampoo + Soap Bundle](https://herborganic.store/products/nabat-bundle): Rs. 1,299
+- [About](https://herborganic.store/about): About the family brand
+- [Blog](https://herborganic.store/blog/): Hair and skin care guides
+
+## Contact
+- Email: info@herborganic.store
+- WhatsApp: +92 343 7124768
