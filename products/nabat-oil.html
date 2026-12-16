@@ -52,7 +52,10 @@
     "https://herborganic.store/images/v2/nabat-oil-7.jpg",
     "https://herborganic.store/images/v2/nabat-oil-8.jpg"
   ],
-  "brand": { "@type": "Brand", "name": "Herb & Organics" },
+  "brand": {
+    "@type": "Brand",
+    "name": "Herb & Organics"
+  },
   "sku": "nabat-oil",
   "url": "https://herborganic.store/products/nabat-oil",
   "offers": {
@@ -66,8 +69,31 @@
     "itemCondition": "https://schema.org/NewCondition",
     "shippingDetails": {
       "@type": "OfferShippingDetails",
-      "shippingRate": { "@type": "MonetaryAmount", "value": "200", "currency": "PKR" },
-      "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "PK" }
+      "shippingRate": {
+        "@type": "MonetaryAmount",
+        "value": "200",
+        "currency": "PKR"
+      },
+      "shippingDestination": {
+        "@type": "DefinedRegion",
+        "addressCountry": "PK"
+      },
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 3,
+          "maxValue": 5,
+          "unitCode": "DAY"
+        }
+      }
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "applicableCountry": "PK",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 7,
+      "returnMethod": "https://schema.org/ReturnByMail"
     }
   }
 }
