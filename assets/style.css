@@ -787,3 +787,16 @@ html, body { overflow-x: hidden; overflow-x: clip; }
 .p-fab { background: #175734; border-color: #D9A83F; }
 .p-drawer-head { background: #175734; }
 .p-item .p-price { color: #175734; }
+
+/* ============================================================
+   v48 — mobile full-width (2026-12-16, mudasir ki report):
+   pages ka viewport width=1200 tha, is liye mobile par
+   desktop width render hoti thi aur side khali rehti thi.
+   Viewport ab device-width hai; ye block sirf safety hai taake
+   koi hissa screen se bahar na jaye aur store poori
+   mobile chaudai par show ho. Rang/theme nahi badla.
+   ============================================================ */
+html, body { width: 100%; max-width: 100%; }
+body { margin: 0; }
+.wrap { width: 100%; }
+img, video, iframe { max-width: 100%; }
