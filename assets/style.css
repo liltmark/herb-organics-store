@@ -807,3 +807,21 @@ html, body { overflow-x: hidden; overflow-x: clip; max-width: 100%; }
 .p-drawer { display: none; }
 .p-drawer.open { display: flex; animation: p-drawer-in .28s ease; }
 @keyframes p-drawer-in { from { transform: translateX(105%); } to { transform: translateX(0); } }
+
+/* ============================================================
+   v50 — sirf button ki jagah (2026-12-16, mudasir ki order):
+   'Sirf aur sirf us button ko side par le aao, bilkul unke
+   qareeb. Baqi jo hai, baqi waisay rehne do.'
+   Mobile par store ka content left ~73% me aata hai aur
+   right ~27% khali rehta hai; WhatsApp/agent button fixed
+   right:18px se us khali jagah ke far end par chala jata tha.
+   Sirf touch/mobile par button ko khali jagah ki chaudai
+   (~446 layout px, screenshot se measured) left shift karke
+   store content ke kinare ke bilkul qareeb kar diya hai.
+   Layout, scaling, structure, rang, prices — kuch nahi badla.
+   ============================================================ */
+@media (pointer: coarse) and (max-width: 1200px) {
+  .wa-float { right: 464px; }
+  .chat-fab { right: 464px; }
+  .chat-panel { right: 464px; }
+}
