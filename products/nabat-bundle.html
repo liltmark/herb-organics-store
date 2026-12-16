@@ -16,7 +16,7 @@
 <script>if(window.innerWidth<900){document.documentElement.className+=" store-scaling";setTimeout(function(){document.documentElement.classList.remove("store-scaling")},1500);}</script>
 
 <title>NABAT Shampoo + Herbal Soap Bundle in Pakistan | Herb &amp; Organics</title>
-<meta name="description" content="Buy the NABAT Shampoo + Nabat Herbal Soap Bundle in Pakistan — sulphate free herbal shampoo 300 ml plus traditional Moroccan herbal soap (Small Packet) for Rs. 1,299. COD nationwide — order on this website.">
+<meta name="description" content="NABAT shampoo 300 ml + Nabat Herbal Soap (Small) bundle in Pakistan for Rs. 1,299. Sulphate free, COD nationwide, delivery Rs. 200 in 3–5 days.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://herborganic.store/products/nabat-bundle">
 <meta name="theme-color" content="#4a3421">
@@ -44,7 +44,10 @@
   "name": "NABAT Shampoo + Nabat Herbal Soap Bundle",
   "description": "NABAT Herbal & Organic Shampoo 300 ml plus Nabat Herbal Soap Small Packet together. Sulphate free, paraben free herbal shampoo with 50+ natural ingredients, and traditional Moroccan olive-based herbal soap that deep cleanses and gently exfoliates.",
   "image": "https://herborganic.store/images/nabat-shampoo.jpg",
-  "brand": { "@type": "Brand", "name": "Herb & Organics" },
+  "brand": {
+    "@type": "Brand",
+    "name": "Herb & Organics"
+  },
   "sku": "nabat-bundle-shampoo-soap-small",
   "url": "https://herborganic.store/products/nabat-bundle",
   "offers": {
@@ -56,8 +59,31 @@
     "itemCondition": "https://schema.org/NewCondition",
     "shippingDetails": {
       "@type": "OfferShippingDetails",
-      "shippingRate": { "@type": "MonetaryAmount", "value": "200", "currency": "PKR" },
-      "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "PK" }
+      "shippingRate": {
+        "@type": "MonetaryAmount",
+        "value": "200",
+        "currency": "PKR"
+      },
+      "shippingDestination": {
+        "@type": "DefinedRegion",
+        "addressCountry": "PK"
+      },
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 3,
+          "maxValue": 5,
+          "unitCode": "DAY"
+        }
+      }
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "applicableCountry": "PK",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 7,
+      "returnMethod": "https://schema.org/ReturnByMail"
     }
   }
 }
