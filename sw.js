@@ -3,7 +3,7 @@
    offline navigation fallback to the homepage. */
 "use strict";
 
-var CACHE_NAME = "herb-organics-v55";
+var CACHE_NAME = "herb-organics-v56";
 
 var CORE_ASSETS = [
   "/",
@@ -97,3 +97,5 @@ self.addEventListener("fetch", function (event) {
 
 /* v44 rebuild trigger — no functional change */
 /* v51 rebuild trigger */
+
+/* v53 bottom-space fix */
