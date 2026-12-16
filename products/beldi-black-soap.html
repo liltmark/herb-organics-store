@@ -44,7 +44,10 @@
   "name": "Nabat Herbal Soap — Traditional Moroccan Nabat Herbal Soap",
   "description": "Traditional Moroccan Nabat Herbal Soap: a rich, olive-based handmade soap bars that deep cleanse, gently exfoliates dead skin cells, unclogs pores and nourishes skin naturally with olive goodness and natural minerals. Ideal for body, face (with caution), hands and feet. Perfect for the hammam ritual.",
   "image": "https://herborganic.store/images/v2/beldi-soap-5.jpg",
-  "brand": { "@type": "Brand", "name": "Herb & Organics" },
+  "brand": {
+    "@type": "Brand",
+    "name": "Herb & Organics"
+  },
   "sku": "beldi-black-soap",
   "url": "https://herborganic.store/products/beldi-black-soap",
   "offers": {
@@ -58,8 +61,31 @@
     "itemCondition": "https://schema.org/NewCondition",
     "shippingDetails": {
       "@type": "OfferShippingDetails",
-      "shippingRate": { "@type": "MonetaryAmount", "value": "200", "currency": "PKR" },
-      "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "PK" }
+      "shippingRate": {
+        "@type": "MonetaryAmount",
+        "value": "200",
+        "currency": "PKR"
+      },
+      "shippingDestination": {
+        "@type": "DefinedRegion",
+        "addressCountry": "PK"
+      },
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 3,
+          "maxValue": 5,
+          "unitCode": "DAY"
+        }
+      }
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "applicableCountry": "PK",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 7,
+      "returnMethod": "https://schema.org/ReturnByMail"
     }
   }
 }
