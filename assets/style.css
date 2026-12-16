@@ -789,14 +789,21 @@ html, body { overflow-x: hidden; overflow-x: clip; }
 .p-item .p-price { color: #175734; }
 
 /* ============================================================
-   v48 — mobile full-width (2026-12-16, mudasir ki report):
-   pages ka viewport width=1200 tha, is liye mobile par
-   desktop width render hoti thi aur side khali rehti thi.
-   Viewport ab device-width hai; ye block sirf safety hai taake
-   koi hissa screen se bahar na jaye aur store poori
-   mobile chaudai par show ho. Rang/theme nahi badla.
+   v49 — asal layout wapas + right khali jagah ka fix
+   (2026-12-16, mudasir ki correction): store ka asal
+   structure (width=1200 wala room layout) waisa hi rahega,
+   sirf khali space khatam hogi. Band products drawer
+   translateX(105%) se screen ke bahar khara tha; mobile
+   browser us bahar walay hisay ko bhi page ki chaudai me
+   gin kar poora page sikor deta tha, jis se right par
+   khali jagah reh jati thi aur WhatsApp/agent button us
+   khali jagah ke aakhir par chalay jatay thay. Ab band
+   drawer display:none hai (page ki chaudai me shamil
+   nahi), khulnay par waisa hi slide-in hoga. Rang, theme,
+   prices, hero structure — kuch nahi badla.
    ============================================================ */
-html, body { width: 100%; max-width: 100%; }
-body { margin: 0; }
-.wrap { width: 100%; }
-img, video, iframe { max-width: 100%; }
+html, body { overflow-x: hidden; overflow-x: clip; max-width: 100%; }
+.ot-bar { overflow: hidden; max-width: 100%; }
+.p-drawer { display: none; }
+.p-drawer.open { display: flex; animation: p-drawer-in .28s ease; }
+@keyframes p-drawer-in { from { transform: translateX(105%); } to { transform: translateX(0); } }
