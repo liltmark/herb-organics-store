@@ -347,7 +347,7 @@
   } catch (e) {}
 })();
 
-/* v52 store scaler: asal 1200px layout ko mobile screen par
+/* v52/v53 store scaler: asal 1200px layout ko mobile screen par
    transform scale se poora fit karo (khali space khatam,
    structure waisa hi). Sirf un pages par jahan
    <meta name="store-scale" content="1200"> hai. */
@@ -369,11 +369,21 @@
   function fit() {
     var s = window.innerWidth / W;
     wrap.style.transform = "scale(" + s + ")";
-    document.body.style.height = Math.ceil(wrap.scrollHeight * s) + "px";
+    /* v53: wrapper absolute hai (flow se bahar), body ki height
+       hi page ki height hai = scaled content height. offsetHeight
+       asal layout height hai; images/fonts/embed load honay par
+       badalti hai, is liye neechay har tabdeeli par recalc hai. */
+    document.body.style.height = Math.ceil(wrap.offsetHeight * s) + "px";
   }
   fit();
   window.addEventListener("resize", fit);
   window.addEventListener("orientationchange", function () { setTimeout(fit, 300); });
   window.addEventListener("load", fit);
+  if (window.ResizeObserver) { new ResizeObserver(fit).observe(wrap); }
+  wrap.querySelectorAll("img").forEach(function (img) {
+    if (!img.complete) { img.addEventListener("load", fit); img.addEventListener("error", fit); }
+  });
+  if (document.fonts && document.fonts.ready) { document.fonts.ready.then(fit); }
+  [500, 1500, 3000].forEach(function (t) { setTimeout(fit, t); });
   document.documentElement.classList.remove("store-scaling");
 })();
