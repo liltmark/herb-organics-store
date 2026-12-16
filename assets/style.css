@@ -821,7 +821,29 @@ html, body { overflow-x: hidden; overflow-x: clip; max-width: 100%; }
    Layout, scaling, structure, rang, prices — kuch nahi badla.
    ============================================================ */
 @media (pointer: coarse) and (max-width: 1200px) {
-  .wa-float { right: 464px; }
-  .chat-fab { right: 464px; }
-  .chat-panel { right: 464px; }
+  .wa-float { right: 18px; }
+  .chat-fab { right: 18px; }
+  .chat-panel { right: 18px; }
 }
+
+/* ============================================================
+   v51 — right khali space khatam, asal layout waisa hi
+   (2026-12-16, mudasir): button qareeb aa gaya tha lekin
+   khali space baqi thi. Wajah: sirf width=1200 par mobile
+   browser (Samsung Internet) page ko overflow samait fit
+   karne ke liye zoom-out kar deta tha, content left ~73%
+   me sikur jata tha aur right ~27% safed khali reh jata
+   tha. Fix do hisso me hai: (1) har store page ke head me
+   chhota scaler script initial-scale = screen-width/1200
+   set karta hai, yani asal 1200 wala room layout poori
+   mobile screen par fit hota hai, koi stacking nahi;
+   (2) neechay containment: koi section/element 1200 layout
+   se bahar nahi ja sakta. v50 ka right:464px hack hata
+   diya, button wapas screen kinare right:18px par hai.
+   Rang, theme, prices, hero/products structure — kuch
+   nahi badla.
+   ============================================================ */
+@media (pointer: coarse) { html, body { max-width: 1200px; overflow-x: hidden; overflow-x: clip; } }
+.ot-bar, .trust-strip, .site-header, .hero, .section, .site-footer { max-width: 100%; overflow-x: clip; }
+img, iframe, video, table { max-width: 100%; }
+blockquote.instagram-media { min-width: 0 !important; max-width: 100% !important; }
